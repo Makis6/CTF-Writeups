@@ -78,6 +78,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 
 - 🔒 [Autopilot](Season%2012/Autopilot/Autopilot.md)
 - 🔒 [DutyBound](Season%2012/DutyBound/DutyBound.md)
+- 🔒 [Handler](Season%2012/Handler/Handler.md)
 - 🔒 [Layover](Season%2012/Layover/Layover.md)
 - 🔒 [RedEye](Season%2012/RedEye/RedEye.md)
 - 🔒 [Stream](Season%2012/Stream/Stream.md)
@@ -122,6 +123,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 **Linux**
 
 - [FireFlow](Medium/Linux/FireFlow/FireFlow.md)
+- [Odori](Medium/Linux/Odori/Odori.md)
 - [SmartHire](Medium/Linux/SmartHire/SmartHire.md)
 
 **Windows**
@@ -147,6 +149,8 @@ A collection of my writeups for Sherlock on Hack The Box, defensive/forensics ch
 
 ### Very Easy
 
+- 🔒 [Assistant](Sherlock/Very%20Easy/Assistant/Assistant.md)
+- [CrownJewel-1](Sherlock/Very%20Easy/CrownJewel-1/CrownJewel-1.md)
 - [MangoBleed](Sherlock/Very%20Easy/MangoBleed/MangoBleed.md)
 - [PCAP Analysis](Sherlock/Very%20Easy/PCAP%20Analysis/PCAP%20Analysis.md)
 - 🔒 [PhantomRing](Sherlock/Very%20Easy/PhantomRing/PhantomRing.md)
