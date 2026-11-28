@@ -151,6 +151,7 @@ A collection of my writeups for Sherlock on Hack The Box, defensive/forensics ch
 
 - 🔒 [Assistant](Sherlock/Very%20Easy/Assistant/Assistant.md)
 - [CrownJewel-1](Sherlock/Very%20Easy/CrownJewel-1/CrownJewel-1.md)
+- [Dream Job-1](Sherlock/Very%20Easy/Dream%20Job-1/Dream%20Job-1.md)
 - [MangoBleed](Sherlock/Very%20Easy/MangoBleed/MangoBleed.md)
 - [PCAP Analysis](Sherlock/Very%20Easy/PCAP%20Analysis/PCAP%20Analysis.md)
 - 🔒 [PhantomRing](Sherlock/Very%20Easy/PhantomRing/PhantomRing.md)
