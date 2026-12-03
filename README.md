@@ -154,6 +154,7 @@ A collection of my writeups for Sherlock on Hack The Box, defensive/forensics ch
 - [Dream Job-1](Sherlock/Very%20Easy/Dream%20Job-1/Dream%20Job-1.md)
 - [MangoBleed](Sherlock/Very%20Easy/MangoBleed/MangoBleed.md)
 - [PCAP Analysis](Sherlock/Very%20Easy/PCAP%20Analysis/PCAP%20Analysis.md)
+- [PhantomCheck](Sherlock/Very%20Easy/PhantomCheck/PhantomCheck.md)
 - 🔒 [PhantomRing](Sherlock/Very%20Easy/PhantomRing/PhantomRing.md)
 - [PowerShell_Script](Sherlock/Very%20Easy/PowerShell_Script/PowerShell_Script.md)
 - [Reaper](Sherlock/Very%20Easy/Reaper/Reaper.md)
