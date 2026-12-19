@@ -64,7 +64,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 
 - [Checkpoint](Season%2011/Checkpoint/Checkpoint.md)
 - 🔒 [Cohort](Season%2011/Cohort/Cohort.md)
-- 🔒 [Connected](Season%2011/Connected/Connected.md)
+- [Connected](Season%2011/Connected/Connected.md)
 - 🔒 [DanglingTree](Season%2011/DanglingTree/DanglingTree.md)
 - 🔒 [DarkZeroReturns](Season%2011/DarkZeroReturns/DarkZeroReturns.md)
 - [DevHub](Season%2011/DevHub/DevHub.md)
@@ -155,7 +155,7 @@ A collection of my writeups for Sherlock on Hack The Box, defensive/forensics ch
 - [MangoBleed](Sherlock/Very%20Easy/MangoBleed/MangoBleed.md)
 - [PCAP Analysis](Sherlock/Very%20Easy/PCAP%20Analysis/PCAP%20Analysis.md)
 - [PhantomCheck](Sherlock/Very%20Easy/PhantomCheck/PhantomCheck.md)
-- 🔒 [PhantomRing](Sherlock/Very%20Easy/PhantomRing/PhantomRing.md)
+- [PhantomRing](Sherlock/Very%20Easy/PhantomRing/PhantomRing.md)
 - [PowerShell_Script](Sherlock/Very%20Easy/PowerShell_Script/PowerShell_Script.md)
 - [Reaper](Sherlock/Very%20Easy/Reaper/Reaper.md)
 - [RomCom](Sherlock/Very%20Easy/RomCom/RomCom.md)
