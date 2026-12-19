@@ -102,6 +102,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Precious](Easy/Linux/Precious/Precious.md)
 - [Shocker](Easy/Linux/Shocker/Shocker.md)
 - [Soccer](Easy/Linux/Soccer/Soccer.md)
+- 🔒 [Spindle](Easy/Linux/Spindle/Spindle.md)
 - [SteamCloud](Easy/Linux/SteamCloud/SteamCloud.md)
 - [TwoMillions](Easy/Linux/TwoMillions/TwoMillions.md)
 - [Writeup](Easy/Linux/Writeup/Writeup.md)
@@ -113,6 +114,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Baby](Easy/Windows/Baby/Baby.md)
 - [Blue](Easy/Windows/Blue/Blue.md)
 - [Cicada](Easy/Windows/Cicada/Cicada.md)
+- 🔒 [Darkness](Easy/Windows/Darkness/Darkness.md)
 - [Driver](Easy/Windows/Driver/Driver.md)
 - [Eighteen](Easy/Windows/Eighteen/Eighteen.md)
 - [Lock](Easy/Windows/Lock/Lock.md)
@@ -129,6 +131,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 **Windows**
 
 - [Certified](Medium/Windows/Certified/Certified.md)
+- [DarkTrust](Medium/Windows/DarkTrust/DarkTrust.md)
 - [Sendai](Medium/Windows/Sendai/Sendai.md)
 
 ### Hard
