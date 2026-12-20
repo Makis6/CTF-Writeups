@@ -124,6 +124,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 
 **Linux**
 
+- 🔒 [FailStation](Medium/Linux/FailStation/FailStation.md)
 - [FireFlow](Medium/Linux/FireFlow/FireFlow.md)
 - [Odori](Medium/Linux/Odori/Odori.md)
 - [SmartHire](Medium/Linux/SmartHire/SmartHire.md)
