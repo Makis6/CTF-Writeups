@@ -37,6 +37,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [BroScience](CWES%20Prep%20Track/BroScience/BroScience.md)
 - [Editorial](CWES%20Prep%20Track/Editorial/Editorial.md)
 - [Imagery](CWES%20Prep%20Track/Imagery/Imagery.md)
+- [OnlyHacks](CWES%20Prep%20Track/OnlyHacks/OnlyHacks.md)
 
 ### CPTS Prep Track - Ippsec
 
