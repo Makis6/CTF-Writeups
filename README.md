@@ -96,6 +96,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Devvortex](Easy/Linux/Devvortex/Devvortex.md)
 - [DoubleTake](Easy/Linux/DoubleTake/DoubleTake.md)
 - [Editor](Easy/Linux/Editor/Editor.md)
+- [Editorial](Easy/Linux/Editorial/Editorial.md)
 - 🔒 [Management](Easy/Linux/Management/Management.md)
 - [Nexus](Easy/Linux/Nexus/Nexus.md)
 - [Pandora](Easy/Linux/Pandora/Pandora.md)
@@ -126,6 +127,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 
 - 🔒 [FailStation](Medium/Linux/FailStation/FailStation.md)
 - [FireFlow](Medium/Linux/FireFlow/FireFlow.md)
+- [Imagery](Medium/Linux/Imagery/Imagery.md)
 - [Odori](Medium/Linux/Odori/Odori.md)
 - [SmartHire](Medium/Linux/SmartHire/SmartHire.md)
 
