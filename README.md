@@ -32,6 +32,10 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Voleur](CPTS%20Prep%20Track/Voleur/Voleur.md)
 - [VulnCicada](CPTS%20Prep%20Track/VulnCicada/VulnCicada.md)
 
+### CWES Prep Track
+
+- [BroScience](CWES%20Prep%20Track/BroScience/BroScience.md)
+
 ### CPTS Prep Track - Ippsec
 
 - [Blackfield](CPTS%20Prep%20Track%20Ippsec/Blackfield/Blackfield.md)
