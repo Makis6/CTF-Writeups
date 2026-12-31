@@ -36,6 +36,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 
 - [BroScience](CWES%20Prep%20Track/BroScience/BroScience.md)
 - [Editorial](CWES%20Prep%20Track/Editorial/Editorial.md)
+- [Era](CWES%20Prep%20Track/Era/Era.md)
 - [Imagery](CWES%20Prep%20Track/Imagery/Imagery.md)
 
 **Challenges**
