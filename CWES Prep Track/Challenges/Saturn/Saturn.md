@@ -152,3 +152,8 @@ The redirect was followed server-side and the flag was returned, confirming the 
 |---|---|
 |Tear down redirect infrastructure|Delete the short link, the webhook rule, and any redirect server used during exploitation.|
 |Target side|No persistence was established on the target; nothing to remove there.|
+
+
+<div align="center">
+  <img src="Images/Saturn%20-%20pwned.png" width="600" alt="Saturn has been Pwned">
+</div>
