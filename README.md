@@ -37,7 +37,14 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [BroScience](CWES%20Prep%20Track/BroScience/BroScience.md)
 - [Editorial](CWES%20Prep%20Track/Editorial/Editorial.md)
 - [Imagery](CWES%20Prep%20Track/Imagery/Imagery.md)
-- [OnlyHacks](CWES%20Prep%20Track/OnlyHacks/OnlyHacks.md)
+
+**Challenges**
+
+- [Armaxis](CWES%20Prep%20Track/Challenges/Armaxis/Armaxis.md)
+- [Blackout Ops](CWES%20Prep%20Track/Challenges/Blackout%20Ops/Blackout%20Ops.md)
+- [OnlyHacks](CWES%20Prep%20Track/Challenges/OnlyHacks/OnlyHacks.md)
+- [Saturn](CWES%20Prep%20Track/Challenges/Saturn/Saturn.md)
+- [SpeedNet](CWES%20Prep%20Track/Challenges/SpeedNet/SpeedNet.md)
 
 ### CPTS Prep Track - Ippsec
 
