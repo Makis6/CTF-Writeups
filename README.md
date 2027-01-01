@@ -38,6 +38,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Editorial](CWES%20Prep%20Track/Editorial/Editorial.md)
 - [Era](CWES%20Prep%20Track/Era/Era.md)
 - [Imagery](CWES%20Prep%20Track/Imagery/Imagery.md)
+- [MonitorsThree](CWES%20Prep%20Track/MonitorsThree/MonitorsThree.md)
 
 **Challenges**
 
@@ -106,6 +107,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 **Linux**
 
 - [BoardLight](Easy/Linux/BoardLight/BoardLight.md)
+- [BountyHunter](Easy/Linux/BountyHunter/BountyHunter.md)
 - [Chemistry](Easy/Linux/Chemistry/Chemistry.md)
 - [Data](Easy/Linux/Data/Data.md)
 - [Devvortex](Easy/Linux/Devvortex/Devvortex.md)
