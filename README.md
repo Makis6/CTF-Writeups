@@ -113,6 +113,7 @@ This repository only contains writeups for **retired** HackTheBox machines, or o
 - [Devvortex](Easy/Linux/Devvortex/Devvortex.md)
 - [DoubleTake](Easy/Linux/DoubleTake/DoubleTake.md)
 - [Editor](Easy/Linux/Editor/Editor.md)
+- [Headless](Easy/Linux/Headless/Headless.md)
 - 🔒 [Management](Easy/Linux/Management/Management.md)
 - [Nexus](Easy/Linux/Nexus/Nexus.md)
 - [Pandora](Easy/Linux/Pandora/Pandora.md)
